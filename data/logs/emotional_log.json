@@ -3090,5 +3090,20 @@
     ],
     "portfolio_value": 6624.34,
     "return_pct": -33.76
+  },
+  {
+    "date": "2026-12-01",
+    "decisions": [
+      {
+        "action": "BUY",
+        "ticker": "TSLA",
+        "shares": 0.572,
+        "price": 413.73,
+        "value": 236.67,
+        "justification": "Market's green today (+0.6%). TSLA up 3.4%! 'no news' \u2014 this sounds huge. Buying while it's still moving."
+      }
+    ],
+    "portfolio_value": 6582.55,
+    "return_pct": -34.17
   }
 ]

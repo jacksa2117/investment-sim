@@ -3615,5 +3615,30 @@
     ],
     "portfolio_value": 11056.64,
     "return_pct": 10.57
+  },
+  {
+    "date": "2026-12-01",
+    "decisions": [
+      {
+        "action": "SELL",
+        "ticker": "DOGE-USD",
+        "shares": 0.0001,
+        "price": 0.06,
+        "value": 0.0,
+        "pct_sold": 50,
+        "justification": "Stop-loss: DOGE-USD down 22.6% and WSB buzz dying (0 mentions). Cutting losers."
+      },
+      {
+        "action": "SELL",
+        "ticker": "SOL-USD",
+        "shares": 0.0001,
+        "price": 73.49,
+        "value": 0.01,
+        "pct_sold": 50,
+        "justification": "Stop-loss: SOL-USD down 21.1% and WSB buzz dying (0 mentions). Cutting losers."
+      }
+    ],
+    "portfolio_value": 11083.12,
+    "return_pct": 10.83
   }
 ]

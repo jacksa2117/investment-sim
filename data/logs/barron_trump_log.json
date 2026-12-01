@@ -3215,5 +3215,20 @@
     ],
     "portfolio_value": 9402.68,
     "return_pct": -5.97
+  },
+  {
+    "date": "2026-12-01",
+    "decisions": [
+      {
+        "action": "BUY",
+        "ticker": "MSTR",
+        "shares": 4.2458,
+        "price": 79.55,
+        "value": 337.75,
+        "justification": "RSI=28 oversold on MSTR. Classic dip buy. Trump sentiment: +0.00. F&G=50."
+      }
+    ],
+    "portfolio_value": 9495.69,
+    "return_pct": -5.04
   }
 ]
