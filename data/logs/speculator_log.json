@@ -3640,5 +3640,21 @@
     ],
     "portfolio_value": 11083.12,
     "return_pct": 10.83
+  },
+  {
+    "date": "2026-12-01",
+    "decisions": [
+      {
+        "action": "SELL",
+        "ticker": "DOGE-USD",
+        "shares": 0.0001,
+        "price": 0.06,
+        "value": 0.0,
+        "pct_sold": 50,
+        "justification": "Stop-loss: DOGE-USD down 23.5% and WSB buzz dying (0 mentions). Cutting losers."
+      }
+    ],
+    "portfolio_value": 11083.12,
+    "return_pct": 10.83
   }
 ]

@@ -1,28 +1,28 @@
 {
   "agent_name": "Barron Trump",
   "starting_capital": 10000,
-  "cash": 1538.6572,
+  "cash": 1261.6989,
   "holdings": {
     "BTC-USD": {
       "shares": 0.040256,
       "avg_cost": 60916.3256,
-      "current_price": 60419.75,
-      "current_value": 2432.26,
-      "unrealized_pnl_pct": -0.82
+      "current_price": 61125.8086,
+      "current_value": 2460.68,
+      "unrealized_pnl_pct": 0.34
     },
     "ETH-USD": {
       "shares": 0.003335,
       "avg_cost": 1737.9883,
-      "current_price": 1697.3101,
-      "current_value": 5.66,
-      "unrealized_pnl_pct": -2.34
+      "current_price": 1708.21,
+      "current_value": 5.7,
+      "unrealized_pnl_pct": -1.71
     },
     "DOGE-USD": {
       "shares": 33119.311971,
       "avg_cost": 0.0799,
-      "current_price": 0.06,
-      "current_value": 1987.16,
-      "unrealized_pnl_pct": -24.91
+      "current_price": 0.0593,
+      "current_value": 1963.98,
+      "unrealized_pnl_pct": -25.78
     },
     "NVDA": {
       "shares": 4.524406,
@@ -34,16 +34,16 @@
     "SOL-USD": {
       "shares": 2.246186,
       "avg_cost": 93.1932,
-      "current_price": 73.49,
-      "current_value": 165.07,
-      "unrealized_pnl_pct": -21.14
+      "current_price": 73.62,
+      "current_value": 165.36,
+      "unrealized_pnl_pct": -21.0
     },
     "MSTR": {
-      "shares": 25.063661,
-      "avg_cost": 80.0521,
+      "shares": 28.545223,
+      "avg_cost": 79.9909,
       "current_price": 79.55,
-      "current_value": 1993.81,
-      "unrealized_pnl_pct": -0.63
+      "current_value": 2270.77,
+      "unrealized_pnl_pct": -0.55
     },
     "TSLA": {
       "shares": 1.650532,
@@ -53,10 +53,10 @@
       "unrealized_pnl_pct": 32.81
     }
   },
-  "total_value": 9495.69,
-  "return_pct": -5.04,
+  "total_value": 9501.26,
+  "return_pct": -4.99,
   "peak_value": 12695.87,
   "max_drawdown": 28.95,
   "last_updated": "2026-12-01",
-  "trade_count": 79
+  "trade_count": 80
 }

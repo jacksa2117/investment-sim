@@ -3,13 +3,6 @@
   "starting_capital": 10000,
   "cash": 8216.5584,
   "holdings": {
-    "DOGE-USD": {
-      "shares": 0.000142,
-      "avg_cost": 0.0775,
-      "current_price": 0.06,
-      "current_value": 0.0,
-      "unrealized_pnl_pct": -22.58
-    },
     "TSLA": {
       "shares": 3.946186,
       "avg_cost": 308.569,
@@ -30,5 +23,5 @@
   "peak_value": 11807.7,
   "max_drawdown": 10.06,
   "last_updated": "2026-12-01",
-  "trade_count": 126
+  "trade_count": 127
 }

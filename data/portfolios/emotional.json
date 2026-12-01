@@ -1,7 +1,7 @@
 {
   "agent_name": "Emotional",
   "starting_capital": 10000,
-  "cash": 1078.1535,
+  "cash": 884.0859,
   "holdings": {
     "PLTR": {
       "shares": 17.778677,
@@ -25,11 +25,11 @@
       "unrealized_pnl_pct": -15.37
     },
     "TSLA": {
-      "shares": 0.585366,
-      "avg_cost": 413.6098,
+      "shares": 1.054434,
+      "avg_cost": 413.6633,
       "current_price": 413.73,
-      "current_value": 242.18,
-      "unrealized_pnl_pct": 0.03
+      "current_value": 436.25,
+      "unrealized_pnl_pct": 0.02
     },
     "NVDA": {
       "shares": 12.405851,
@@ -44,5 +44,5 @@
   "peak_value": 11565.68,
   "max_drawdown": 43.09,
   "last_updated": "2026-12-01",
-  "trade_count": 43
+  "trade_count": 44
 }
