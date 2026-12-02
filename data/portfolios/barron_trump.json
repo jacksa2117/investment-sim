@@ -6,55 +6,55 @@
     "BTC-USD": {
       "shares": 0.040256,
       "avg_cost": 60916.3256,
-      "current_price": 59966.2109,
-      "current_value": 2414.0,
-      "unrealized_pnl_pct": -1.56
+      "current_price": 59499.6602,
+      "current_value": 2395.22,
+      "unrealized_pnl_pct": -2.33
     },
     "ETH-USD": {
       "shares": 0.003335,
       "avg_cost": 1737.9883,
-      "current_price": 1680.39,
-      "current_value": 5.6,
-      "unrealized_pnl_pct": -3.31
+      "current_price": 1662.28,
+      "current_value": 5.54,
+      "unrealized_pnl_pct": -4.36
     },
     "DOGE-USD": {
       "shares": 33119.311971,
       "avg_cost": 0.0799,
-      "current_price": 0.0592,
-      "current_value": 1960.66,
-      "unrealized_pnl_pct": -25.91
+      "current_price": 0.0586,
+      "current_value": 1940.79,
+      "unrealized_pnl_pct": -26.66
     },
     "NVDA": {
       "shares": 4.524406,
       "avg_cost": 177.9635,
-      "current_price": 156.67,
-      "current_value": 708.84,
-      "unrealized_pnl_pct": -11.97
+      "current_price": 151.38,
+      "current_value": 684.9,
+      "unrealized_pnl_pct": -14.94
     },
     "SOL-USD": {
       "shares": 2.246186,
       "avg_cost": 93.1932,
-      "current_price": 72.44,
-      "current_value": 162.71,
-      "unrealized_pnl_pct": -22.27
+      "current_price": 71.96,
+      "current_value": 161.64,
+      "unrealized_pnl_pct": -22.78
     },
     "MSTR": {
       "shares": 28.545223,
       "avg_cost": 79.9909,
-      "current_price": 85.39,
-      "current_value": 2437.48,
-      "unrealized_pnl_pct": 6.75
+      "current_price": 84.35,
+      "current_value": 2407.79,
+      "unrealized_pnl_pct": 5.45
     },
     "TSLA": {
       "shares": 1.650532,
       "avg_cost": 311.5158,
-      "current_price": 424.46,
-      "current_value": 700.58,
-      "unrealized_pnl_pct": 36.26
+      "current_price": 421.49,
+      "current_value": 695.68,
+      "unrealized_pnl_pct": 35.3
     }
   },
-  "total_value": 9651.58,
-  "return_pct": -3.48,
+  "total_value": 9553.27,
+  "return_pct": -4.47,
   "peak_value": 12695.87,
   "max_drawdown": 28.95,
   "last_updated": "2026-12-02",

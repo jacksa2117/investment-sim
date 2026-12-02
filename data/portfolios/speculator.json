@@ -6,20 +6,20 @@
     "TSLA": {
       "shares": 3.946186,
       "avg_cost": 308.569,
-      "current_price": 424.46,
-      "current_value": 1675.0,
-      "unrealized_pnl_pct": 37.56
+      "current_price": 421.49,
+      "current_value": 1663.28,
+      "unrealized_pnl_pct": 36.6
     },
     "PLTR": {
       "shares": 7.327653,
       "avg_cost": 154.99,
-      "current_price": 180.55,
-      "current_value": 1323.01,
-      "unrealized_pnl_pct": 16.49
+      "current_price": 181.18,
+      "current_value": 1327.62,
+      "unrealized_pnl_pct": 16.9
     }
   },
-  "total_value": 11214.56,
-  "return_pct": 12.15,
+  "total_value": 11207.46,
+  "return_pct": 12.07,
   "peak_value": 11807.7,
   "max_drawdown": 10.06,
   "last_updated": "2026-12-02",

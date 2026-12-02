@@ -1,35 +1,42 @@
 {
   "agent_name": "Value Investor",
   "starting_capital": 10000,
-  "cash": 4500.0,
+  "cash": 3375.0,
   "holdings": {
     "BRK-B": {
       "shares": 4.241692,
       "avg_cost": 471.51,
-      "current_price": 543.61,
-      "current_value": 2305.83,
-      "unrealized_pnl_pct": 15.29
+      "current_price": 573.66,
+      "current_value": 2433.29,
+      "unrealized_pnl_pct": 21.66
     },
     "JPM": {
       "shares": 6.645401,
       "avg_cost": 300.96,
-      "current_price": 336.02,
-      "current_value": 2232.99,
-      "unrealized_pnl_pct": 11.65
+      "current_price": 326.8437,
+      "current_value": 2172.01,
+      "unrealized_pnl_pct": 8.6
     },
     "BAC": {
       "shares": 28.582317,
       "avg_cost": 52.48,
-      "current_price": 49.955,
-      "current_value": 1427.83,
-      "unrealized_pnl_pct": -4.81
+      "current_price": 49.04,
+      "current_value": 1401.68,
+      "unrealized_pnl_pct": -6.55
+    },
+    "CVX": {
+      "shares": 5.179558,
+      "avg_cost": 217.2,
+      "current_price": 217.2,
+      "current_value": 1125.0,
+      "unrealized_pnl_pct": 0.0
     }
   },
-  "total_value": 10466.64,
-  "return_pct": 4.67,
+  "total_value": 10506.97,
+  "return_pct": 5.07,
   "peak_value": 10978.14,
   "max_drawdown": 5.55,
-  "last_updated": "2026-10-30",
-  "trade_count": 3,
-  "last_check_week": "2026-43"
+  "last_updated": "2026-12-02",
+  "trade_count": 4,
+  "last_check_week": "2026-48"
 }

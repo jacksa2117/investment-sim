@@ -1,49 +1,49 @@
 {
   "agent_name": "Aggressive Growth",
   "starting_capital": 10000,
-  "cash": 91.1544,
+  "cash": 63.1863,
   "holdings": {
     "PLTR": {
       "shares": 14.3056,
       "avg_cost": 149.0016,
-      "current_price": 185.61,
-      "current_value": 2655.26,
-      "unrealized_pnl_pct": 24.57
+      "current_price": 181.18,
+      "current_value": 2591.89,
+      "unrealized_pnl_pct": 21.6
     },
     "NVDA": {
-      "shares": 8.527062,
-      "avg_cost": 222.82,
-      "current_price": 202.69,
-      "current_value": 1728.35,
-      "unrealized_pnl_pct": -9.03
-    },
-    "CRWD": {
-      "shares": 8.133925,
-      "avg_cost": 198.56,
-      "current_price": 248.625,
-      "current_value": 2022.3,
-      "unrealized_pnl_pct": 25.21
+      "shares": 11.46007,
+      "avg_cost": 204.5362,
+      "current_price": 151.38,
+      "current_value": 1734.83,
+      "unrealized_pnl_pct": -25.99
     },
     "AMD": {
       "shares": 3.954657,
       "avg_cost": 455.415,
-      "current_price": 498.99,
-      "current_value": 1973.33,
-      "unrealized_pnl_pct": 9.57
+      "current_price": 456.525,
+      "current_value": 1805.4,
+      "unrealized_pnl_pct": 0.24
     },
     "SNOW": {
-      "shares": 5.067687,
-      "avg_cost": 341.76,
-      "current_price": 303.3742,
-      "current_value": 1537.41,
-      "unrealized_pnl_pct": -11.23
+      "shares": 5.86982,
+      "avg_cost": 335.4452,
+      "current_price": 295.55,
+      "current_value": 1734.83,
+      "unrealized_pnl_pct": -11.89
+    },
+    "META": {
+      "shares": 1.875637,
+      "avg_cost": 640.07,
+      "current_price": 640.07,
+      "current_value": 1200.54,
+      "unrealized_pnl_pct": 0.0
     }
   },
-  "total_value": 10007.8,
-  "return_pct": 0.08,
+  "total_value": 9130.66,
+  "return_pct": -8.69,
   "peak_value": 11513.66,
-  "max_drawdown": 19.7,
-  "last_updated": "2026-10-30",
-  "trade_count": 32,
-  "last_rebalance_month": "2026-10"
+  "max_drawdown": 20.7,
+  "last_updated": "2026-12-02",
+  "trade_count": 36,
+  "last_rebalance_month": "2026-12"
 }

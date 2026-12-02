@@ -1316,5 +1316,45 @@
     ],
     "portfolio_value": 10007.8,
     "return_pct": 0.08
+  },
+  {
+    "date": "2026-12-02",
+    "decisions": [
+      {
+        "action": "SELL",
+        "ticker": "CRWD",
+        "shares": 8.1339,
+        "price": 227.89,
+        "value": 1853.64,
+        "pct_sold": 100,
+        "justification": "CRWD rotated out of top 5. Sentiment: news=+0.00(''). Reallocating to higher-conviction names."
+      },
+      {
+        "action": "BUY",
+        "ticker": "NVDA",
+        "shares": 2.933,
+        "price": 151.38,
+        "value": 444.0,
+        "justification": "Top-5 growth pick: NVDA. 103% YoY revenue growth. Sentiment: news=+0.00(''). Tolerates 30%+ drawdowns for asymmetric upside."
+      },
+      {
+        "action": "BUY",
+        "ticker": "SNOW",
+        "shares": 0.8021,
+        "price": 295.55,
+        "value": 237.07,
+        "justification": "Top-5 growth pick: SNOW. 35% YoY revenue growth. Sentiment: news=+0.00(''). Tolerates 30%+ drawdowns for asymmetric upside."
+      },
+      {
+        "action": "BUY",
+        "ticker": "META",
+        "shares": 1.8756,
+        "price": 640.07,
+        "value": 1200.54,
+        "justification": "Top-5 growth pick: META. 26% YoY revenue growth. Sentiment: news=+0.00(''). Tolerates 30%+ drawdowns for asymmetric upside."
+      }
+    ],
+    "portfolio_value": 9130.66,
+    "return_pct": -8.69
   }
 ]
