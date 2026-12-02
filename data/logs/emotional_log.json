@@ -3120,5 +3120,20 @@
     ],
     "portfolio_value": 6582.55,
     "return_pct": -34.17
+  },
+  {
+    "date": "2026-12-02",
+    "decisions": [
+      {
+        "action": "BUY",
+        "ticker": "AMD",
+        "shares": 0.3432,
+        "price": 463.7,
+        "value": 159.14,
+        "justification": "Market's green today (+0.8%). AMD up 8.4%! 'no news' \u2014 this sounds huge. Buying while it's still moving."
+      }
+    ],
+    "portfolio_value": 6890.26,
+    "return_pct": -31.1
   }
 ]
