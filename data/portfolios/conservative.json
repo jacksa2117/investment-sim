@@ -6,36 +6,36 @@
     "BND": {
       "shares": 47.814208,
       "avg_cost": 73.2,
-      "current_price": 70.635,
-      "current_value": 3377.36,
-      "unrealized_pnl_pct": -3.5
+      "current_price": 70.6001,
+      "current_value": 3375.69,
+      "unrealized_pnl_pct": -3.55
     },
     "GLD": {
       "shares": 4.854958,
       "avg_cost": 411.95,
-      "current_price": 333.8313,
-      "current_value": 1620.74,
-      "unrealized_pnl_pct": -18.96
+      "current_price": 342.85,
+      "current_value": 1664.52,
+      "unrealized_pnl_pct": -16.77
     },
     "SCHD": {
       "shares": 77.232005,
       "avg_cost": 32.37,
-      "current_price": 35.715,
-      "current_value": 2758.34,
-      "unrealized_pnl_pct": 10.33
+      "current_price": 35.4656,
+      "current_value": 2739.08,
+      "unrealized_pnl_pct": 9.56
     },
     "VIG": {
       "shares": 4.238366,
       "avg_cost": 235.94,
-      "current_price": 246.965,
-      "current_value": 1046.73,
-      "unrealized_pnl_pct": 4.67
+      "current_price": 246.4344,
+      "current_value": 1044.48,
+      "unrealized_pnl_pct": 4.45
     }
   },
-  "total_value": 9803.16,
-  "return_pct": -1.97,
+  "total_value": 9823.77,
+  "return_pct": -1.76,
   "peak_value": 10288.19,
   "max_drawdown": 5.59,
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "trade_count": 4
 }

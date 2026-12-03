@@ -6,37 +6,37 @@
     "BRK-B": {
       "shares": 4.241692,
       "avg_cost": 471.51,
-      "current_price": 573.66,
-      "current_value": 2433.29,
-      "unrealized_pnl_pct": 21.66
+      "current_price": 571.66,
+      "current_value": 2424.81,
+      "unrealized_pnl_pct": 21.24
     },
     "JPM": {
       "shares": 6.645401,
       "avg_cost": 300.96,
-      "current_price": 326.8437,
-      "current_value": 2172.01,
-      "unrealized_pnl_pct": 8.6
+      "current_price": 322.0,
+      "current_value": 2139.82,
+      "unrealized_pnl_pct": 6.99
     },
     "BAC": {
       "shares": 28.582317,
       "avg_cost": 52.48,
-      "current_price": 49.04,
-      "current_value": 1401.68,
-      "unrealized_pnl_pct": -6.55
+      "current_price": 47.72,
+      "current_value": 1363.95,
+      "unrealized_pnl_pct": -9.07
     },
     "CVX": {
       "shares": 5.179558,
       "avg_cost": 217.2,
-      "current_price": 217.2,
-      "current_value": 1125.0,
-      "unrealized_pnl_pct": 0.0
+      "current_price": 213.59,
+      "current_value": 1106.3,
+      "unrealized_pnl_pct": -1.66
     }
   },
-  "total_value": 10506.97,
-  "return_pct": 5.07,
+  "total_value": 10409.87,
+  "return_pct": 4.1,
   "peak_value": 10978.14,
   "max_drawdown": 5.55,
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "trade_count": 4,
   "last_check_week": "2026-48"
 }

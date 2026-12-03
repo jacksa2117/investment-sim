@@ -3678,5 +3678,20 @@
     ],
     "portfolio_value": 11207.46,
     "return_pct": 12.07
+  },
+  {
+    "date": "2026-12-03",
+    "decisions": [
+      {
+        "action": "BUY",
+        "ticker": "BTC-USD",
+        "shares": 0.0207,
+        "price": 54255.02,
+        "value": 1124.9,
+        "justification": "RSI=20 oversold bounce on BTC-USD. News sentiment: +0.00. F&G=50 (Neutral)."
+      }
+    ],
+    "portfolio_value": 11249.0,
+    "return_pct": 12.49
   }
 ]
