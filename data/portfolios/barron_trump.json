@@ -1,62 +1,62 @@
 {
   "agent_name": "Barron Trump",
   "starting_capital": 10000,
-  "cash": 1395.6989,
+  "cash": 1404.2489,
   "holdings": {
     "BTC-USD": {
       "shares": 0.040256,
       "avg_cost": 60916.3256,
-      "current_price": 51712.7695,
-      "current_value": 2081.75,
-      "unrealized_pnl_pct": -15.11
+      "current_price": 48360.4883,
+      "current_value": 1946.8,
+      "unrealized_pnl_pct": -20.61
     },
     "ETH-USD": {
       "shares": 0.003335,
       "avg_cost": 1737.9883,
-      "current_price": 1584.88,
-      "current_value": 5.29,
-      "unrealized_pnl_pct": -8.81
+      "current_price": 1508.4399,
+      "current_value": 5.03,
+      "unrealized_pnl_pct": -13.21
     },
     "DOGE-USD": {
       "shares": 33119.311971,
       "avg_cost": 0.0799,
-      "current_price": 0.056,
-      "current_value": 1854.68,
-      "unrealized_pnl_pct": -29.91
+      "current_price": 0.0526,
+      "current_value": 1742.08,
+      "unrealized_pnl_pct": -34.17
     },
     "NVDA": {
       "shares": 4.524406,
       "avg_cost": 177.9635,
-      "current_price": 150.57,
-      "current_value": 681.24,
-      "unrealized_pnl_pct": -15.39
+      "current_price": 138.81,
+      "current_value": 628.03,
+      "unrealized_pnl_pct": -22.0
     },
     "SOL-USD": {
-      "shares": 0.280773,
+      "shares": 0.140386,
       "avg_cost": 93.1932,
-      "current_price": 68.33,
-      "current_value": 19.19,
-      "unrealized_pnl_pct": -26.68
+      "current_price": 60.88,
+      "current_value": 8.55,
+      "unrealized_pnl_pct": -34.67
     },
     "MSTR": {
       "shares": 28.545223,
       "avg_cost": 79.9909,
-      "current_price": 70.96,
-      "current_value": 2025.57,
-      "unrealized_pnl_pct": -11.29
+      "current_price": 64.4,
+      "current_value": 1838.31,
+      "unrealized_pnl_pct": -19.49
     },
     "TSLA": {
       "shares": 1.650532,
       "avg_cost": 311.5158,
-      "current_price": 424.76,
-      "current_value": 701.08,
-      "unrealized_pnl_pct": 36.35
+      "current_price": 410.65,
+      "current_value": 677.79,
+      "unrealized_pnl_pct": 31.82
     }
   },
-  "total_value": 8764.49,
-  "return_pct": -12.36,
+  "total_value": 8250.84,
+  "return_pct": -17.49,
   "peak_value": 12695.87,
-  "max_drawdown": 31.34,
+  "max_drawdown": 35.01,
   "last_updated": "2026-12-04",
-  "trade_count": 83
+  "trade_count": 84
 }

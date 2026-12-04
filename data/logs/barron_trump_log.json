@@ -3315,5 +3315,21 @@
     ],
     "portfolio_value": 8764.49,
     "return_pct": -12.36
+  },
+  {
+    "date": "2026-12-04",
+    "decisions": [
+      {
+        "action": "SELL",
+        "ticker": "SOL-USD",
+        "shares": 0.1404,
+        "price": 60.88,
+        "value": 8.55,
+        "pct_sold": 50,
+        "justification": "Stop-loss: SOL-USD down 34.7%. Cutting half. Not a Trump asset so no emotional attachment."
+      }
+    ],
+    "portfolio_value": 8250.84,
+    "return_pct": -17.49
   }
 ]

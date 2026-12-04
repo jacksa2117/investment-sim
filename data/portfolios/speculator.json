@@ -6,27 +6,27 @@
     "TSLA": {
       "shares": 3.946186,
       "avg_cost": 308.569,
-      "current_price": 424.76,
-      "current_value": 1676.18,
-      "unrealized_pnl_pct": 37.65
+      "current_price": 410.65,
+      "current_value": 1620.5,
+      "unrealized_pnl_pct": 33.08
     },
     "PLTR": {
       "shares": 7.327653,
       "avg_cost": 154.99,
-      "current_price": 181.77,
-      "current_value": 1331.95,
-      "unrealized_pnl_pct": 17.28
+      "current_price": 177.92,
+      "current_value": 1303.74,
+      "unrealized_pnl_pct": 14.79
     },
     "BTC-USD": {
       "shares": 0.063136,
       "avg_cost": 52557.2832,
-      "current_price": 51712.7695,
-      "current_value": 3264.94,
-      "unrealized_pnl_pct": -1.61
+      "current_price": 48360.4883,
+      "current_value": 3053.29,
+      "unrealized_pnl_pct": -7.99
     }
   },
-  "total_value": 11171.37,
-  "return_pct": 11.71,
+  "total_value": 10875.83,
+  "return_pct": 8.76,
   "peak_value": 11807.7,
   "max_drawdown": 10.06,
   "last_updated": "2026-12-04",
