@@ -20,15 +20,15 @@
     "BTC-USD": {
       "shares": 0.063136,
       "avg_cost": 52557.2832,
-      "current_price": 48360.4883,
-      "current_value": 3053.29,
-      "unrealized_pnl_pct": -7.99
+      "current_price": 43617.3398,
+      "current_value": 2753.82,
+      "unrealized_pnl_pct": -17.01
     }
   },
-  "total_value": 10875.83,
-  "return_pct": 8.76,
+  "total_value": 10576.37,
+  "return_pct": 5.76,
   "peak_value": 11807.7,
-  "max_drawdown": 10.06,
-  "last_updated": "2026-12-04",
+  "max_drawdown": 10.43,
+  "last_updated": "2026-12-05",
   "trade_count": 130
 }

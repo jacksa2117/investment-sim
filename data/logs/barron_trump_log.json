@@ -3331,5 +3331,30 @@
     ],
     "portfolio_value": 8250.84,
     "return_pct": -17.49
+  },
+  {
+    "date": "2026-12-05",
+    "decisions": [
+      {
+        "action": "SELL",
+        "ticker": "BTC-USD",
+        "shares": 0.0201,
+        "price": 43617.34,
+        "value": 877.93,
+        "pct_sold": 50,
+        "justification": "Stop-loss: BTC-USD down 28.4%. Cutting half. Not a Trump asset so no emotional attachment."
+      },
+      {
+        "action": "SELL",
+        "ticker": "SOL-USD",
+        "shares": 0.0702,
+        "price": 55.36,
+        "value": 3.89,
+        "pct_sold": 50,
+        "justification": "Stop-loss: SOL-USD down 40.6%. Cutting half. Not a Trump asset so no emotional attachment."
+      }
+    ],
+    "portfolio_value": 7797.04,
+    "return_pct": -22.03
   }
 ]
