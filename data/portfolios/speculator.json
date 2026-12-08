@@ -1,7 +1,7 @@
 {
   "agent_name": "Speculator",
   "starting_capital": 10000,
-  "cash": 4898.3048,
+  "cash": 4016.6099,
   "holdings": {
     "TSLA": {
       "shares": 3.946186,
@@ -20,15 +20,22 @@
     "BTC-USD": {
       "shares": 0.063136,
       "avg_cost": 52557.2832,
-      "current_price": 47018.2617,
-      "current_value": 2968.54,
-      "unrealized_pnl_pct": -10.54
+      "current_price": 47606.0781,
+      "current_value": 3005.66,
+      "unrealized_pnl_pct": -9.42
+    },
+    "MSTR": {
+      "shares": 13.549944,
+      "avg_cost": 65.07,
+      "current_price": 65.07,
+      "current_value": 881.69,
+      "unrealized_pnl_pct": 0.0
     }
   },
-  "total_value": 10620.62,
-  "return_pct": 6.21,
+  "total_value": 10657.73,
+  "return_pct": 6.58,
   "peak_value": 11807.7,
   "max_drawdown": 10.43,
   "last_updated": "2026-12-08",
-  "trade_count": 130
+  "trade_count": 131
 }

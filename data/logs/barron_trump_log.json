@@ -3381,5 +3381,30 @@
     ],
     "portfolio_value": 7898.2,
     "return_pct": -21.02
+  },
+  {
+    "date": "2026-12-08",
+    "decisions": [
+      {
+        "action": "SELL",
+        "ticker": "NVDA",
+        "shares": 1.1311,
+        "price": 130.87,
+        "value": 148.03,
+        "pct_sold": 50,
+        "justification": "Stop-loss: NVDA down 26.5%. Cutting half. Not a Trump asset so no emotional attachment."
+      },
+      {
+        "action": "SELL",
+        "ticker": "SOL-USD",
+        "shares": 0.0175,
+        "price": 59.96,
+        "value": 1.05,
+        "pct_sold": 50,
+        "justification": "Stop-loss: SOL-USD down 35.7%. Cutting half. Not a Trump asset so no emotional attachment."
+      }
+    ],
+    "portfolio_value": 7926.68,
+    "return_pct": -20.73
   }
 ]
