@@ -1,41 +1,41 @@
 {
   "agent_name": "Speculator",
   "starting_capital": 10000,
-  "cash": 4016.6099,
+  "cash": 3293.6201,
   "holdings": {
     "TSLA": {
       "shares": 3.946186,
       "avg_cost": 308.569,
-      "current_price": 368.12,
-      "current_value": 1452.67,
-      "unrealized_pnl_pct": 19.3
+      "current_price": 364.7,
+      "current_value": 1439.17,
+      "unrealized_pnl_pct": 18.19
     },
     "PLTR": {
       "shares": 7.327653,
       "avg_cost": 154.99,
-      "current_price": 177.56,
-      "current_value": 1301.1,
-      "unrealized_pnl_pct": 14.56
+      "current_price": 184.42,
+      "current_value": 1351.37,
+      "unrealized_pnl_pct": 18.99
     },
     "BTC-USD": {
       "shares": 0.063136,
       "avg_cost": 52557.2832,
-      "current_price": 47606.0781,
-      "current_value": 3005.66,
-      "unrealized_pnl_pct": -9.42
+      "current_price": 47480.8281,
+      "current_value": 2997.75,
+      "unrealized_pnl_pct": -9.66
     },
     "MSTR": {
-      "shares": 13.549944,
-      "avg_cost": 65.07,
-      "current_price": 65.07,
-      "current_value": 881.69,
-      "unrealized_pnl_pct": 0.0
+      "shares": 24.776493,
+      "avg_cost": 64.7664,
+      "current_price": 64.4,
+      "current_value": 1595.61,
+      "unrealized_pnl_pct": -0.57
     }
   },
-  "total_value": 10657.73,
-  "return_pct": 6.58,
+  "total_value": 10677.52,
+  "return_pct": 6.78,
   "peak_value": 11807.7,
   "max_drawdown": 10.43,
-  "last_updated": "2026-12-08",
-  "trade_count": 131
+  "last_updated": "2026-12-09",
+  "trade_count": 132
 }
