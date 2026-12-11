@@ -3319,5 +3319,57 @@
     ],
     "portfolio_value": 6364.41,
     "return_pct": -36.36
+  },
+  {
+    "date": "2026-12-11",
+    "decisions": [
+      {
+        "action": "SELL",
+        "ticker": "PLTR",
+        "shares": 3.3335,
+        "price": 180.87,
+        "value": 602.93,
+        "pct_sold": 75,
+        "justification": "PANIC! Market COLLAPSING (-2.9% today)! I can't watch this anymore. SELLING 75% before it goes to zero! News sentiment: +0.00."
+      },
+      {
+        "action": "SELL",
+        "ticker": "COIN",
+        "shares": 0.1519,
+        "price": 100.59,
+        "value": 15.28,
+        "pct_sold": 75,
+        "justification": "PANIC! Market COLLAPSING (-2.9% today)! I can't watch this anymore. SELLING 75% before it goes to zero! News sentiment: +0.00."
+      },
+      {
+        "action": "SELL",
+        "ticker": "AMD",
+        "shares": 0.1922,
+        "price": 407.45,
+        "value": 78.33,
+        "pct_sold": 75,
+        "justification": "PANIC! Market COLLAPSING (-2.9% today)! I can't watch this anymore. SELLING 75% before it goes to zero! News sentiment: +0.00."
+      },
+      {
+        "action": "SELL",
+        "ticker": "TSLA",
+        "shares": 0.1977,
+        "price": 347.87,
+        "value": 68.78,
+        "pct_sold": 75,
+        "justification": "PANIC! Market COLLAPSING (-2.9% today)! I can't watch this anymore. SELLING 75% before it goes to zero! News sentiment: +0.00."
+      },
+      {
+        "action": "SELL",
+        "ticker": "NVDA",
+        "shares": 2.3261,
+        "price": 125.57,
+        "value": 292.09,
+        "pct_sold": 75,
+        "justification": "PANIC! Market COLLAPSING (-2.9% today)! I can't watch this anymore. SELLING 75% before it goes to zero! News sentiment: +0.00."
+      }
+    ],
+    "portfolio_value": 6364.42,
+    "return_pct": -36.36
   }
 ]
