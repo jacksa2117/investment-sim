@@ -3845,5 +3845,20 @@
     ],
     "portfolio_value": 10540.93,
     "return_pct": 5.41
+  },
+  {
+    "date": "2026-12-12",
+    "decisions": [
+      {
+        "action": "BUY",
+        "ticker": "GME",
+        "shares": 23.372,
+        "price": 20.8,
+        "value": 486.14,
+        "justification": "RSI=23 oversold bounce on GME. News sentiment: +0.00. F&G=50 (Neutral)."
+      }
+    ],
+    "portfolio_value": 10442.35,
+    "return_pct": 4.42
   }
 ]
