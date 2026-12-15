@@ -3890,5 +3890,20 @@
     ],
     "portfolio_value": 10268.26,
     "return_pct": 2.68
+  },
+  {
+    "date": "2026-12-15",
+    "decisions": [
+      {
+        "action": "BUY",
+        "ticker": "MSTR",
+        "shares": 4.677,
+        "price": 57.31,
+        "value": 268.04,
+        "justification": "RSI=26 oversold bounce on MSTR. News sentiment: +0.00. F&G=50 (Neutral)."
+      }
+    ],
+    "portfolio_value": 10304.12,
+    "return_pct": 3.04
   }
 ]

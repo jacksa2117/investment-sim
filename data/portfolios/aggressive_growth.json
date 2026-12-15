@@ -1,49 +1,49 @@
 {
   "agent_name": "Aggressive Growth",
   "starting_capital": 10000,
-  "cash": 63.1863,
+  "cash": 765.2863,
   "holdings": {
     "PLTR": {
       "shares": 14.3056,
       "avg_cost": 149.0016,
-      "current_price": 184.46,
-      "current_value": 2638.81,
-      "unrealized_pnl_pct": 23.8
+      "current_price": 178.21,
+      "current_value": 2549.4,
+      "unrealized_pnl_pct": 19.6
     },
     "NVDA": {
-      "shares": 11.46007,
+      "shares": 5.730035,
       "avg_cost": 204.5362,
-      "current_price": 150.93,
-      "current_value": 1729.67,
-      "unrealized_pnl_pct": -26.21
+      "current_price": 122.53,
+      "current_value": 702.1,
+      "unrealized_pnl_pct": -40.09
     },
     "AMD": {
       "shares": 3.954657,
       "avg_cost": 455.415,
-      "current_price": 491.855,
-      "current_value": 1945.12,
-      "unrealized_pnl_pct": 8.0
+      "current_price": 409.02,
+      "current_value": 1617.53,
+      "unrealized_pnl_pct": -10.19
     },
     "SNOW": {
       "shares": 5.86982,
       "avg_cost": 335.4452,
-      "current_price": 286.545,
-      "current_value": 1681.97,
-      "unrealized_pnl_pct": -14.58
+      "current_price": 277.225,
+      "current_value": 1627.26,
+      "unrealized_pnl_pct": -17.36
     },
     "META": {
       "shares": 1.875637,
       "avg_cost": 640.07,
-      "current_price": 633.33,
-      "current_value": 1187.9,
-      "unrealized_pnl_pct": -1.05
+      "current_price": 667.87,
+      "current_value": 1252.68,
+      "unrealized_pnl_pct": 4.34
     }
   },
-  "total_value": 9246.65,
-  "return_pct": -7.53,
+  "total_value": 8514.26,
+  "return_pct": -14.86,
   "peak_value": 11513.66,
-  "max_drawdown": 20.7,
-  "last_updated": "2026-12-03",
-  "trade_count": 36,
+  "max_drawdown": 26.05,
+  "last_updated": "2026-12-15",
+  "trade_count": 37,
   "last_rebalance_month": "2026-12"
 }
