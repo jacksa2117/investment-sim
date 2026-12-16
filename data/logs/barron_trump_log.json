@@ -3674,5 +3674,39 @@
     ],
     "portfolio_value": 7553.19,
     "return_pct": -24.47
+  },
+  {
+    "date": "2026-12-16",
+    "decisions": [
+      {
+        "action": "SELL",
+        "ticker": "BTC-USD",
+        "shares": 0.0025,
+        "price": 44111.35,
+        "value": 110.98,
+        "pct_sold": 50,
+        "justification": "Stop-loss: BTC-USD down 27.6%. Cutting half. Not a Trump asset so no emotional attachment."
+      },
+      {
+        "action": "SELL",
+        "ticker": "NVDA",
+        "shares": 0.0006,
+        "price": 123.62,
+        "value": 0.07,
+        "pct_sold": 50,
+        "justification": "Stop-loss: NVDA down 30.5%. Cutting half. Not a Trump asset so no emotional attachment."
+      },
+      {
+        "action": "SELL",
+        "ticker": "MSTR",
+        "shares": 3.5682,
+        "price": 59.05,
+        "value": 210.7,
+        "pct_sold": 50,
+        "justification": "Stop-loss: MSTR down 26.2%. Cutting half. Not a Trump asset so no emotional attachment."
+      }
+    ],
+    "portfolio_value": 7516.88,
+    "return_pct": -24.83
   }
 ]
