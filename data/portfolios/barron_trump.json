@@ -1,55 +1,55 @@
 {
   "agent_name": "Barron Trump",
   "starting_capital": 10000,
-  "cash": 5298.4489,
+  "cash": 5373.9989,
   "holdings": {
     "BTC-USD": {
-      "shares": 0.001258,
+      "shares": 0.000629,
       "avg_cost": 60916.3256,
-      "current_price": 43660.9219,
-      "current_value": 54.93,
-      "unrealized_pnl_pct": -28.33
+      "current_price": 44029.3789,
+      "current_value": 27.69,
+      "unrealized_pnl_pct": -27.72
     },
     "ETH-USD": {
       "shares": 0.003335,
       "avg_cost": 1737.9883,
-      "current_price": 1356.8199,
-      "current_value": 4.52,
-      "unrealized_pnl_pct": -21.93
+      "current_price": 1351.4301,
+      "current_value": 4.51,
+      "unrealized_pnl_pct": -22.24
     },
     "DOGE-USD": {
       "shares": 33119.311971,
       "avg_cost": 0.0799,
-      "current_price": 0.0435,
-      "current_value": 1440.69,
-      "unrealized_pnl_pct": -45.56
+      "current_price": 0.0438,
+      "current_value": 1450.63,
+      "unrealized_pnl_pct": -45.18
     },
     "NVDA": {
-      "shares": 0.000276,
+      "shares": 0.000138,
       "avg_cost": 177.9635,
-      "current_price": 123.62,
-      "current_value": 0.03,
-      "unrealized_pnl_pct": -30.54
+      "current_price": 123.28,
+      "current_value": 0.02,
+      "unrealized_pnl_pct": -30.73
     },
     "MSTR": {
-      "shares": 1.784077,
+      "shares": 0.892038,
       "avg_cost": 79.9909,
-      "current_price": 59.05,
-      "current_value": 105.35,
-      "unrealized_pnl_pct": -26.18
+      "current_price": 53.63,
+      "current_value": 47.84,
+      "unrealized_pnl_pct": -32.95
     },
     "TSLA": {
       "shares": 1.650532,
       "avg_cost": 311.5158,
-      "current_price": 362.57,
-      "current_value": 598.43,
-      "unrealized_pnl_pct": 16.39
+      "current_price": 363.56,
+      "current_value": 600.07,
+      "unrealized_pnl_pct": 16.71
     }
   },
-  "total_value": 7502.41,
-  "return_pct": -24.98,
+  "total_value": 7504.75,
+  "return_pct": -24.95,
   "peak_value": 12695.87,
   "max_drawdown": 40.91,
   "last_updated": "2026-12-16",
-  "trade_count": 118
+  "trade_count": 121
 }
