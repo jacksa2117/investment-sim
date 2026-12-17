@@ -6,22 +6,22 @@
     "SPY": {
       "shares": 9.21574,
       "avg_cost": 759.57,
-      "current_price": 697.05,
-      "current_value": 6423.83,
-      "unrealized_pnl_pct": -8.23
+      "current_price": 716.45,
+      "current_value": 6602.62,
+      "unrealized_pnl_pct": -5.68
     },
     "VT": {
       "shares": 5.647945,
       "avg_cost": 159.35,
-      "current_price": 144.375,
-      "current_value": 815.42,
-      "unrealized_pnl_pct": -9.4
+      "current_price": 147.6,
+      "current_value": 833.64,
+      "unrealized_pnl_pct": -7.37
     }
   },
-  "total_value": 9339.25,
-  "return_pct": -6.61,
+  "total_value": 9536.25,
+  "return_pct": -4.64,
   "peak_value": 10191.31,
   "max_drawdown": 8.36,
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-17",
   "trade_count": 2
 }

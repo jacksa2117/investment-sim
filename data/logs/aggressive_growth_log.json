@@ -1383,5 +1383,21 @@
     ],
     "portfolio_value": 8514.26,
     "return_pct": -14.86
+  },
+  {
+    "date": "2026-12-17",
+    "decisions": [
+      {
+        "action": "SELL",
+        "ticker": "NVDA",
+        "shares": 2.865,
+        "price": 137.89,
+        "value": 395.06,
+        "pct_sold": 50,
+        "justification": "Stop-loss: NVDA down 32.6%. News: news=+0.00(''). Cutting half to preserve capital."
+      }
+    ],
+    "portfolio_value": 9329.22,
+    "return_pct": -6.71
   }
 ]

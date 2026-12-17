@@ -3463,5 +3463,20 @@
     ],
     "portfolio_value": 6265.42,
     "return_pct": -37.35
+  },
+  {
+    "date": "2026-12-17",
+    "decisions": [
+      {
+        "action": "BUY",
+        "ticker": "AMD",
+        "shares": 3.9019,
+        "price": 500.08,
+        "value": 1951.26,
+        "justification": "Market PUMPING (2.9% today)! I HAVE to buy AMD right now before it goes parabolic! 1W return: 22.7%."
+      }
+    ],
+    "portfolio_value": 6504.21,
+    "return_pct": -34.96
   }
 ]

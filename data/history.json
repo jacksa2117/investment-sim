@@ -2150,6 +2150,28 @@
         "Barron Trump": -24.47
       },
       "fear_greed": 50.0
+    },
+    {
+      "date": "2026-12-17",
+      "values": {
+        "Conservative": 9636.28,
+        "Passive Indexer": 9536.25,
+        "Aggressive Growth": 9329.22,
+        "Speculator": 10567.38,
+        "Value Investor": 10095.9,
+        "Emotional": 6504.21,
+        "Barron Trump": 7643.6
+      },
+      "returns": {
+        "Conservative": -3.64,
+        "Passive Indexer": -4.64,
+        "Aggressive Growth": -6.71,
+        "Speculator": 5.67,
+        "Value Investor": 0.96,
+        "Emotional": -34.96,
+        "Barron Trump": -23.56
+      },
+      "fear_greed": 50.0
     }
   ]
 }

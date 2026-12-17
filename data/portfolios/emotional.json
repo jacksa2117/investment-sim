@@ -1,48 +1,48 @@
 {
   "agent_name": "Emotional",
   "starting_capital": 10000,
-  "cash": 4929.7993,
+  "cash": 2978.5363,
   "holdings": {
     "PLTR": {
       "shares": 1.111167,
       "avg_cost": 171.9804,
-      "current_price": 177.96,
-      "current_value": 197.74,
-      "unrealized_pnl_pct": 3.48
+      "current_price": 193.75,
+      "current_value": 215.29,
+      "unrealized_pnl_pct": 12.66
     },
     "COIN": {
       "shares": 0.050623,
       "avg_cost": 155.8141,
-      "current_price": 90.3,
-      "current_value": 4.57,
-      "unrealized_pnl_pct": -42.05
+      "current_price": 92.64,
+      "current_value": 4.69,
+      "unrealized_pnl_pct": -40.54
     },
     "AMD": {
-      "shares": 2.445311,
-      "avg_cost": 455.4207,
-      "current_price": 415.79,
-      "current_value": 1016.74,
-      "unrealized_pnl_pct": -8.7
+      "shares": 6.347213,
+      "avg_cost": 482.8747,
+      "current_price": 500.08,
+      "current_value": 3174.11,
+      "unrealized_pnl_pct": 3.56
     },
     "TSLA": {
       "shares": 0.065902,
       "avg_cost": 413.6633,
-      "current_price": 366.18,
-      "current_value": 24.13,
-      "unrealized_pnl_pct": -11.48
+      "current_price": 374.2987,
+      "current_value": 24.67,
+      "unrealized_pnl_pct": -9.52
     },
     "NVDA": {
       "shares": 0.775366,
       "avg_cost": 165.0595,
-      "current_price": 119.22,
-      "current_value": 92.44,
-      "unrealized_pnl_pct": -27.77
+      "current_price": 137.89,
+      "current_value": 106.92,
+      "unrealized_pnl_pct": -16.46
     }
   },
-  "total_value": 6265.42,
-  "return_pct": -37.35,
+  "total_value": 6504.21,
+  "return_pct": -34.96,
   "peak_value": 11565.68,
   "max_drawdown": 45.83,
   "last_updated": "2026-12-17",
-  "trade_count": 56
+  "trade_count": 57
 }
