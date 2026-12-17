@@ -1,55 +1,48 @@
 {
   "agent_name": "Barron Trump",
   "starting_capital": 10000,
-  "cash": 5373.9989,
+  "cash": 5413.4989,
   "holdings": {
     "BTC-USD": {
-      "shares": 0.000629,
+      "shares": 0.000315,
       "avg_cost": 60916.3256,
-      "current_price": 44029.3789,
-      "current_value": 27.69,
-      "unrealized_pnl_pct": -27.72
+      "current_price": 45046.4219,
+      "current_value": 14.19,
+      "unrealized_pnl_pct": -26.05
     },
     "ETH-USD": {
       "shares": 0.003335,
       "avg_cost": 1737.9883,
-      "current_price": 1351.4301,
-      "current_value": 4.51,
-      "unrealized_pnl_pct": -22.24
+      "current_price": 1388.8,
+      "current_value": 4.63,
+      "unrealized_pnl_pct": -20.09
     },
     "DOGE-USD": {
       "shares": 33119.311971,
       "avg_cost": 0.0799,
-      "current_price": 0.0438,
-      "current_value": 1450.63,
-      "unrealized_pnl_pct": -45.18
-    },
-    "NVDA": {
-      "shares": 0.000138,
-      "avg_cost": 177.9635,
-      "current_price": 123.28,
-      "current_value": 0.02,
-      "unrealized_pnl_pct": -30.73
+      "current_price": 0.0446,
+      "current_value": 1477.12,
+      "unrealized_pnl_pct": -44.18
     },
     "MSTR": {
-      "shares": 0.892038,
+      "shares": 0.446019,
       "avg_cost": 79.9909,
-      "current_price": 53.63,
-      "current_value": 47.84,
-      "unrealized_pnl_pct": -32.95
+      "current_price": 56.76,
+      "current_value": 25.32,
+      "unrealized_pnl_pct": -29.04
     },
     "TSLA": {
       "shares": 1.650532,
       "avg_cost": 311.5158,
-      "current_price": 363.56,
-      "current_value": 600.07,
-      "unrealized_pnl_pct": 16.71
+      "current_price": 366.18,
+      "current_value": 604.39,
+      "unrealized_pnl_pct": 17.55
     }
   },
-  "total_value": 7504.75,
-  "return_pct": -24.95,
+  "total_value": 7539.15,
+  "return_pct": -24.61,
   "peak_value": 12695.87,
   "max_drawdown": 40.91,
-  "last_updated": "2026-12-16",
-  "trade_count": 121
+  "last_updated": "2026-12-17",
+  "trade_count": 124
 }
