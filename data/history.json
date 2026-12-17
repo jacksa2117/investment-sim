@@ -2157,19 +2157,19 @@
         "Conservative": 9636.28,
         "Passive Indexer": 9536.25,
         "Aggressive Growth": 9329.22,
-        "Speculator": 10567.38,
+        "Speculator": 10502.14,
         "Value Investor": 10095.9,
-        "Emotional": 6504.21,
-        "Barron Trump": 7643.6
+        "Emotional": 6550.48,
+        "Barron Trump": 7586.25
       },
       "returns": {
         "Conservative": -3.64,
         "Passive Indexer": -4.64,
         "Aggressive Growth": -6.71,
-        "Speculator": 5.67,
+        "Speculator": 5.02,
         "Value Investor": 0.96,
-        "Emotional": -34.96,
-        "Barron Trump": -23.56
+        "Emotional": -34.5,
+        "Barron Trump": -24.14
       },
       "fear_greed": 50.0
     }
