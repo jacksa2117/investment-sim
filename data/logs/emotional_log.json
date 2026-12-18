@@ -3493,5 +3493,20 @@
     ],
     "portfolio_value": 6550.48,
     "return_pct": -34.5
+  },
+  {
+    "date": "2026-12-18",
+    "decisions": [
+      {
+        "action": "BUY",
+        "ticker": "PLTR",
+        "shares": 1.4456,
+        "price": 203.99,
+        "value": 294.88,
+        "justification": "Market's green today (+1.0%). PLTR up 4.7%! 'no news' \u2014 this sounds huge. Buying while it's still moving."
+      }
+    ],
+    "portfolio_value": 6616.1,
+    "return_pct": -33.84
   }
 ]

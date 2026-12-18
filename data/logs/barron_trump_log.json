@@ -3851,5 +3851,21 @@
     ],
     "portfolio_value": 7586.25,
     "return_pct": -24.14
+  },
+  {
+    "date": "2026-12-18",
+    "decisions": [
+      {
+        "action": "SELL",
+        "ticker": "MSTR",
+        "shares": 0.0558,
+        "price": 58.87,
+        "value": 3.28,
+        "pct_sold": 50,
+        "justification": "Stop-loss: MSTR down 26.4%. Cutting half. Not a Trump asset so no emotional attachment."
+      }
+    ],
+    "portfolio_value": 7677.18,
+    "return_pct": -23.23
   }
 ]
