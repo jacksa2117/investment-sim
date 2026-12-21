@@ -3883,5 +3883,30 @@
     ],
     "portfolio_value": 7698.04,
     "return_pct": -23.02
+  },
+  {
+    "date": "2026-12-21",
+    "decisions": [
+      {
+        "action": "SELL",
+        "ticker": "BTC-USD",
+        "shares": 0.0001,
+        "price": 44959.89,
+        "value": 3.55,
+        "pct_sold": 50,
+        "justification": "Stop-loss: BTC-USD down 26.2%. Cutting half. Not a Trump asset so no emotional attachment."
+      },
+      {
+        "action": "SELL",
+        "ticker": "MSTR",
+        "shares": 0.0139,
+        "price": 57.98,
+        "value": 0.81,
+        "pct_sold": 50,
+        "justification": "Stop-loss: MSTR down 27.5%. Cutting half. Not a Trump asset so no emotional attachment."
+      }
+    ],
+    "portfolio_value": 7681.32,
+    "return_pct": -23.19
   }
 ]
