@@ -6,43 +6,43 @@
     "PLTR": {
       "shares": 3.740513,
       "avg_cost": 194.5647,
-      "current_price": 207.04,
-      "current_value": 774.44,
-      "unrealized_pnl_pct": 6.41
+      "current_price": 204.585,
+      "current_value": 765.25,
+      "unrealized_pnl_pct": 5.15
     },
     "COIN": {
       "shares": 0.050623,
       "avg_cost": 155.8141,
-      "current_price": 96.83,
-      "current_value": 4.9,
-      "unrealized_pnl_pct": -37.86
+      "current_price": 95.1816,
+      "current_value": 4.82,
+      "unrealized_pnl_pct": -38.91
     },
     "AMD": {
       "shares": 8.989946,
       "avg_cost": 490.0196,
-      "current_price": 504.94,
-      "current_value": 4539.38,
-      "unrealized_pnl_pct": 3.04
+      "current_price": 470.06,
+      "current_value": 4225.81,
+      "unrealized_pnl_pct": -4.07
     },
     "TSLA": {
       "shares": 0.065902,
       "avg_cost": 413.6633,
-      "current_price": 391.54,
-      "current_value": 25.8,
-      "unrealized_pnl_pct": -5.35
+      "current_price": 391.85,
+      "current_value": 25.82,
+      "unrealized_pnl_pct": -5.27
     },
     "NVDA": {
       "shares": 0.775366,
       "avg_cost": 165.0595,
-      "current_price": 141.44,
-      "current_value": 109.67,
-      "unrealized_pnl_pct": -14.31
+      "current_price": 135.055,
+      "current_value": 104.72,
+      "unrealized_pnl_pct": -18.18
     }
   },
-  "total_value": 6555.71,
-  "return_pct": -34.44,
+  "total_value": 6227.95,
+  "return_pct": -37.72,
   "peak_value": 11565.68,
-  "max_drawdown": 45.83,
+  "max_drawdown": 46.15,
   "last_updated": "2026-12-22",
   "trade_count": 60
 }
