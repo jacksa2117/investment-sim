@@ -1,27 +1,27 @@
 {
   "agent_name": "Barron Trump",
   "starting_capital": 10000,
-  "cash": 5449.5389,
+  "cash": 5449.9389,
   "holdings": {
     "ETH-USD": {
       "shares": 0.003335,
       "avg_cost": 1737.9883,
-      "current_price": 1478.12,
-      "current_value": 4.93,
-      "unrealized_pnl_pct": -14.95
+      "current_price": 1493.67,
+      "current_value": 4.98,
+      "unrealized_pnl_pct": -14.06
     },
     "DOGE-USD": {
       "shares": 33119.311971,
       "avg_cost": 0.0799,
-      "current_price": 0.0477,
-      "current_value": 1579.79,
-      "unrealized_pnl_pct": -40.3
+      "current_price": 0.0475,
+      "current_value": 1573.17,
+      "unrealized_pnl_pct": -40.55
     },
     "MSTR": {
-      "shares": 0.013938,
+      "shares": 0.006969,
       "avg_cost": 79.9909,
       "current_price": 57.98,
-      "current_value": 0.81,
+      "current_value": 0.4,
       "unrealized_pnl_pct": -27.52
     },
     "TSLA": {
@@ -32,10 +32,10 @@
       "unrealized_pnl_pct": 25.69
     }
   },
-  "total_value": 7681.32,
-  "return_pct": -23.19,
+  "total_value": 7674.74,
+  "return_pct": -23.25,
   "peak_value": 12695.87,
   "max_drawdown": 40.91,
-  "last_updated": "2026-12-21",
-  "trade_count": 131
+  "last_updated": "2026-12-22",
+  "trade_count": 132
 }

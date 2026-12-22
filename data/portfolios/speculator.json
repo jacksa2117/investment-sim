@@ -20,9 +20,9 @@
     "BTC-USD": {
       "shares": 0.063136,
       "avg_cost": 52557.2832,
-      "current_price": 44959.8906,
-      "current_value": 2838.59,
-      "unrealized_pnl_pct": -14.46
+      "current_price": 45301.75,
+      "current_value": 2860.17,
+      "unrealized_pnl_pct": -13.81
     },
     "MSTR": {
       "shares": 38.659302,
@@ -39,10 +39,10 @@
       "unrealized_pnl_pct": -0.93
     }
   },
-  "total_value": 10559.98,
-  "return_pct": 5.6,
+  "total_value": 10581.56,
+  "return_pct": 5.82,
   "peak_value": 11807.7,
   "max_drawdown": 14.57,
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "trade_count": 139
 }
