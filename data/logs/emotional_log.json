@@ -3578,5 +3578,20 @@
     ],
     "portfolio_value": 6340.08,
     "return_pct": -36.6
+  },
+  {
+    "date": "2026-12-24",
+    "decisions": [
+      {
+        "action": "BUY",
+        "ticker": "NVDA",
+        "shares": 1.4081,
+        "price": 140.81,
+        "value": 198.27,
+        "justification": "Market's green today (+0.8%). NVDA up 4.4%! 'no news' \u2014 this sounds huge. Buying while it's still moving."
+      }
+    ],
+    "portfolio_value": 6402.71,
+    "return_pct": -35.97
   }
 ]
