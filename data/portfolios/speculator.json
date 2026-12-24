@@ -6,41 +6,41 @@
     "TSLA": {
       "shares": 3.946186,
       "avg_cost": 308.569,
-      "current_price": 394.02,
-      "current_value": 1554.88,
-      "unrealized_pnl_pct": 27.69
+      "current_price": 393.52,
+      "current_value": 1552.9,
+      "unrealized_pnl_pct": 27.53
     },
     "PLTR": {
       "shares": 7.327653,
       "avg_cost": 154.99,
-      "current_price": 207.83,
-      "current_value": 1522.91,
-      "unrealized_pnl_pct": 34.09
+      "current_price": 208.16,
+      "current_value": 1525.32,
+      "unrealized_pnl_pct": 34.31
     },
     "BTC-USD": {
       "shares": 0.063136,
       "avg_cost": 52557.2832,
-      "current_price": 46890.7305,
-      "current_value": 2960.49,
-      "unrealized_pnl_pct": -10.78
+      "current_price": 48334.2305,
+      "current_value": 3051.63,
+      "unrealized_pnl_pct": -8.04
     },
     "MSTR": {
       "shares": 38.659302,
       "avg_cost": 63.777,
-      "current_price": 61.41,
-      "current_value": 2374.07,
-      "unrealized_pnl_pct": -3.71
+      "current_price": 65.9,
+      "current_value": 2547.65,
+      "unrealized_pnl_pct": 3.33
     },
     "GME": {
       "shares": 78.575975,
       "avg_cost": 20.511,
-      "current_price": 21.4,
-      "current_value": 1681.53,
-      "unrealized_pnl_pct": 4.33
+      "current_price": 22.22,
+      "current_value": 1745.96,
+      "unrealized_pnl_pct": 8.33
     }
   },
-  "total_value": 10914.92,
-  "return_pct": 9.15,
+  "total_value": 11244.52,
+  "return_pct": 12.45,
   "peak_value": 11807.7,
   "max_drawdown": 14.57,
   "last_updated": "2026-12-24",

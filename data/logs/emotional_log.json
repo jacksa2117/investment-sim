@@ -3593,5 +3593,20 @@
     ],
     "portfolio_value": 6402.71,
     "return_pct": -35.97
+  },
+  {
+    "date": "2026-12-24",
+    "decisions": [
+      {
+        "action": "BUY",
+        "ticker": "COIN",
+        "shares": 1.5984,
+        "price": 101.72,
+        "value": 162.58,
+        "justification": "Market's green today (+0.8%). COIN up 3.6%! 'no news' \u2014 this sounds huge. Buying while it's still moving."
+      }
+    ],
+    "portfolio_value": 6347.7,
+    "return_pct": -36.52
   }
 ]
