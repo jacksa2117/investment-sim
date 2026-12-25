@@ -3995,5 +3995,16 @@
     ],
     "portfolio_value": 7757.75,
     "return_pct": -22.42
+  },
+  {
+    "date": "2026-12-25",
+    "decisions": [
+      {
+        "action": "HOLD",
+        "justification": "Chilling. F&G=50. Trump news: +0.00. Top positions: DOGE-USD(-37.4%), TSLA(+26.3%), ETH-USD(-9.3%), MSTR(-17.6%). Cash: $5,450. Waiting for the next meme catalyst."
+      }
+    ],
+    "portfolio_value": 7761.12,
+    "return_pct": -22.39
   }
 ]
