@@ -1,7 +1,7 @@
 {
   "agent_name": "Emotional",
   "starting_capital": 10000,
-  "cash": 740.6636,
+  "cash": 607.3442,
   "holdings": {
     "PLTR": {
       "shares": 3.740513,
@@ -11,11 +11,11 @@
       "unrealized_pnl_pct": 6.99
     },
     "COIN": {
-      "shares": 1.648978,
-      "avg_cost": 103.3807,
+      "shares": 2.959629,
+      "avg_cost": 102.6453,
       "current_price": 101.72,
-      "current_value": 167.73,
-      "unrealized_pnl_pct": -1.61
+      "current_value": 301.05,
+      "unrealized_pnl_pct": -0.9
     },
     "AMD": {
       "shares": 8.989946,
@@ -43,6 +43,6 @@
   "return_pct": -36.52,
   "peak_value": 11565.68,
   "max_drawdown": 46.15,
-  "last_updated": "2026-12-24",
-  "trade_count": 62
+  "last_updated": "2026-12-25",
+  "trade_count": 63
 }
