@@ -4100,5 +4100,16 @@
     ],
     "portfolio_value": 11313.8,
     "return_pct": 13.14
+  },
+  {
+    "date": "2026-12-26",
+    "decisions": [
+      {
+        "action": "HOLD",
+        "justification": "No clear entry/exit. F&G=50 (Neutral). Crypto sent: +0.00. WSB buzz: quiet. Top positions: BTC-USD(-5.1%), MSTR(+3.3%), GME(+8.3%). Cash: $821."
+      }
+    ],
+    "portfolio_value": 11341.16,
+    "return_pct": 13.41
   }
 ]
