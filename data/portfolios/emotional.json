@@ -20,9 +20,9 @@
     "AMD": {
       "shares": 8.989946,
       "avg_cost": 490.0196,
-      "current_price": 481.1,
-      "current_value": 4325.06,
-      "unrealized_pnl_pct": -1.82
+      "current_price": 484.13,
+      "current_value": 4352.3,
+      "unrealized_pnl_pct": -1.2
     },
     "TSLA": {
       "shares": 0.065902,
@@ -39,10 +39,10 @@
       "unrealized_pnl_pct": -5.07
     }
   },
-  "total_value": 6327.54,
-  "return_pct": -36.72,
+  "total_value": 6354.78,
+  "return_pct": -36.45,
   "peak_value": 11565.68,
   "max_drawdown": 46.15,
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "trade_count": 64
 }

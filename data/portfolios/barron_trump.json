@@ -6,9 +6,9 @@
     "ETH-USD": {
       "shares": 0.003335,
       "avg_cost": 1737.9883,
-      "current_price": 1573.61,
-      "current_value": 5.25,
-      "unrealized_pnl_pct": -9.46
+      "current_price": 1576.13,
+      "current_value": 5.26,
+      "unrealized_pnl_pct": -9.31
     },
     "DOGE-USD": {
       "shares": 33119.311971,
@@ -32,10 +32,10 @@
       "unrealized_pnl_pct": 23.86
     }
   },
-  "total_value": 7665.61,
+  "total_value": 7665.62,
   "return_pct": -23.34,
   "peak_value": 12695.87,
   "max_drawdown": 40.91,
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "trade_count": 133
 }
