@@ -6,34 +6,34 @@
     "ETH-USD": {
       "shares": 0.003335,
       "avg_cost": 1737.9883,
-      "current_price": 1587.78,
-      "current_value": 5.3,
-      "unrealized_pnl_pct": -8.64
+      "current_price": 1566.0,
+      "current_value": 5.22,
+      "unrealized_pnl_pct": -9.9
     },
     "DOGE-USD": {
       "shares": 33119.311971,
       "avg_cost": 0.0799,
-      "current_price": 0.046,
-      "current_value": 1523.49,
-      "unrealized_pnl_pct": -42.43
+      "current_price": 0.0444,
+      "current_value": 1470.5,
+      "unrealized_pnl_pct": -44.43
     },
     "MSTR": {
       "shares": 0.003485,
       "avg_cost": 79.9909,
-      "current_price": 62.42,
+      "current_price": 64.1,
       "current_value": 0.22,
-      "unrealized_pnl_pct": -21.97
+      "unrealized_pnl_pct": -19.87
     },
     "TSLA": {
       "shares": 1.650532,
       "avg_cost": 311.5158,
-      "current_price": 387.54,
-      "current_value": 639.65,
-      "unrealized_pnl_pct": 24.4
+      "current_price": 389.99,
+      "current_value": 643.69,
+      "unrealized_pnl_pct": 25.19
     }
   },
-  "total_value": 7618.8,
-  "return_pct": -23.81,
+  "total_value": 7569.78,
+  "return_pct": -24.3,
   "peak_value": 12695.87,
   "max_drawdown": 40.91,
   "last_updated": "2027-01-01",
